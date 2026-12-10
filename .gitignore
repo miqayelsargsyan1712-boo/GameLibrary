@@ -1,3 +1,4 @@
+
 # Prerequisites
 *.d
 
@@ -60,9 +61,16 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
+# Debug information files
 *.dwo
 
-# test output & cache
+# Test output & cache
 Testing/
 .cache/
+
+# Environment and private files
+.env
+isrgrootx1.pem
+
+# Compiled program
+GameLibrary
